@@ -47,7 +47,7 @@ The interface is designed around a practical workflow: review the business dashb
 ## 🖥️ Preview
 
 <p align="center">
-  <img src="assets/dashboard.png" width="85%" alt="Materials Ledger dashboard" />
+  <img src="dashboard.png" width="85%" alt="Materials Ledger dashboard" />
 </p>
 
 ## 🛠️ Built with
